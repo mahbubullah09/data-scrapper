@@ -1,0 +1,454 @@
+2026-06-08 11:45:55,835 [INFO] Cities : Houston TX
+2026-06-08 11:45:55,836 [INFO] TLCs   : 31
+2026-06-08 11:45:55,837 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 11:45:55,837 [INFO] Headless: True
+2026-06-08 11:46:00,434 [INFO] 
+2026-06-08 11:46:00,434 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 11:46:00,435 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 11:46:43,762 [INFO]     found 4 listings on Maps
+2026-06-08 11:46:52,055 [INFO]     skip: Crescent Remodeling Houston — no email on site
+2026-06-08 11:47:27,857 [INFO]     skip: Houston Remodeling Contractors — no email on site
+2026-06-08 11:47:29,800 [INFO]     KEEP [1/10]: Tell Projects General Contractors | 866) 451-2575 | info@tellprojectstx.com
+2026-06-08 11:47:46,856 [INFO]     skip: Coast Design & Build Houston — no email on site
+2026-06-08 11:47:51,553 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 11:49:48,156 [INFO] Cities : Houston TX
+2026-06-08 11:49:48,157 [INFO] TLCs   : 31
+2026-06-08 11:49:48,157 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 11:49:48,157 [INFO] Headless: True
+2026-06-08 11:49:49,529 [INFO] 
+2026-06-08 11:49:49,529 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 11:49:49,529 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 11:50:32,616 [INFO]     found 8 listings on Maps
+2026-06-08 11:50:40,529 [INFO]     skip: Crescent Remodeling Houston — no email on site
+2026-06-08 11:50:59,485 [INFO]     skip: Unique Builders and Remodeling Houston — no email on site
+2026-06-08 11:51:04,471 [INFO]     KEEP [1/10]: Houston Builder Pro | 713) 551-4090 | info@houstonbuilderpro.com  -> wrote to CSV
+2026-06-08 11:51:30,955 [INFO]     skip: Buffalo Home Remodeling & Remediation Services — no email on site
+2026-06-08 11:51:56,311 [INFO]     skip: Premier Remodeling & Construction — no email on site
+2026-06-08 11:52:13,373 [INFO]     skip: Affordable Home Builders of Texas, LLC — no email on site
+2026-06-08 11:52:13,374 [INFO]     skip: Rodriguez Remodeling — no website
+2026-06-08 11:52:15,373 [INFO]     KEEP [2/10]: Houston Builders Inc | 832) 888-1036 | office@houstonbuilderstexas.com  -> wrote to CSV
+2026-06-08 11:52:20,973 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 11:53:06,927 [INFO]     found 7 listings on Maps
+2026-06-08 11:53:12,819 [INFO]     skip: Big City Construction Co — no email on site
+2026-06-08 11:53:15,221 [INFO]     KEEP [3/10]: Kitchen & Bathroom Remodel | 713) 902-9693 | info@kitchenandbathroom-remodel.com  -> wrote to CSV
+2026-06-08 11:53:16,021 [INFO]     KEEP [4/10]: R&L Home Remodel | 832) 346-7408 | ronhomeremodeling@gmail.com  -> wrote to CSV
+2026-06-08 11:53:19,398 [INFO]     KEEP [5/10]: Pi Kitchen and Bath - Houston | 631) 888-5887 | Houston@bykbs.com  -> wrote to CSV
+2026-06-08 11:54:59,395 [INFO] Cities : Houston TX
+2026-06-08 11:54:59,395 [INFO] TLCs   : 31
+2026-06-08 11:54:59,396 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 11:54:59,396 [INFO] Headless: True
+2026-06-08 11:55:00,645 [INFO] 
+2026-06-08 11:55:00,645 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 11:55:00,646 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 11:55:41,382 [INFO]     found 13 listings on Maps
+2026-06-08 11:55:46,730 [INFO]     skip: Crescent Remodeling Houston — no email on site
+2026-06-08 11:56:16,870 [INFO]     skip: Houston Remodeling Contractors — no email on site
+2026-06-08 11:56:18,494 [INFO]     KEEP [1/10]: Tell Projects General Contractors | 866) 451-2575 | info@tellprojectstx.com  -> wrote to CSV
+2026-06-08 11:56:35,178 [INFO]     skip: Coast Design & Build Houston — no email on site
+2026-06-08 11:56:36,901 [INFO]     KEEP [2/10]: Home Remodeling Expert Houston | 832) 447-7687 | info@houstonremodelingexpert.com  -> wrote to CSV
+2026-06-08 11:56:40,083 [INFO]     KEEP [3/10]: Smart Remodeling LLC | 832) 800-8889 | sales@smartremodelingllc.com  -> wrote to CSV
+2026-06-08 11:56:43,378 [INFO]     KEEP [4/10]: DS Total Remodeling | 281) 617-0170 | admin@dstotalremodelingtx.com  -> wrote to CSV
+2026-06-08 11:56:48,521 [INFO]     KEEP [5/10]: Houston's Preferred Contractors | 346) 733-9969 | alfonso@houstonspreferredcontractors.com  -> wrote to CSV
+2026-06-08 11:56:50,306 [INFO]     KEEP [6/10]: Houston Builders Inc | 832) 888-1036 | office@houstonbuilderstexas.com  -> wrote to CSV
+2026-06-08 11:57:03,184 [INFO]     skip: Mendonca Remodeling Houston — no email on site
+2026-06-08 11:57:27,667 [INFO]     skip: Premier Remodeling & Construction — no email on site
+2026-06-08 11:57:27,668 [INFO]     skip: Rodriguez Remodeling — no website
+2026-06-08 11:57:28,824 [INFO]     KEEP [7/10]: Blue Star Construction | 713) 513-0294 | bluestarconstruction07@hotmail.com  -> wrote to CSV
+2026-06-08 11:57:33,811 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 11:57:38,908 [ERROR] Task was destroyed but it is pending!
+task: <Task pending name='Task-421' coro=<BrowserContext.close() done, defined at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_browser_context.py:571> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[SyncBase._sync.<locals>.<lambda>() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_sync_base.py:111, ProtocolCallback.__init__.<locals>.cb() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py:230]>
+2026-06-08 11:57:38,914 [ERROR] Task was destroyed but it is pending!
+task: <Task pending name='Task-420' coro=<Page.wait_for_timeout() done, defined at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_page.py:1126> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[SyncBase._sync.<locals>.<lambda>() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_sync_base.py:111, ProtocolCallback.__init__.<locals>.cb() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py:230]>
+2026-06-08 12:00:32,119 [INFO] Cities : Houston TX
+2026-06-08 12:00:32,119 [INFO] TLCs   : 31
+2026-06-08 12:00:32,120 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 12:00:32,120 [INFO] Headless: True
+2026-06-08 12:00:33,311 [INFO] 
+2026-06-08 12:00:33,312 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 12:00:33,312 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 12:01:06,188 [INFO] Cities : Houston TX
+2026-06-08 12:01:06,189 [INFO] TLCs   : 31
+2026-06-08 12:01:06,189 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 12:01:06,189 [INFO] Headless: False
+2026-06-08 12:01:09,864 [INFO] 
+2026-06-08 12:01:10,261 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 12:01:10,272 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 12:01:27,481 [INFO]     found 3 listings on Maps
+2026-06-08 12:01:33,316 [INFO]     skip: Crescent Remodeling Houston — no email on site
+2026-06-08 12:02:07,919 [INFO]     found 9 listings on Maps
+2026-06-08 12:02:13,118 [INFO]     skip: Buffalo Home Remodeling & Remediation Services — no email on site
+2026-06-08 12:02:13,317 [INFO]     skip: Crescent Remodeling Houston — no email on site
+2026-06-08 12:02:15,043 [INFO]     KEEP [1/10]: Houston Builders Inc | 832) 888-1036 | office@houstonbuilderstexas.com  -> wrote to CSV
+2026-06-08 12:02:18,161 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 12:02:38,339 [INFO]     skip: Unique Builders and Remodeling Houston — no email on site
+2026-06-08 12:02:39,484 [INFO]     KEEP [1/10]: Starz Home Remodeling | 832) 422-2299 | info@starzhomeremodeling.com  -> wrote to CSV
+2026-06-08 12:03:07,361 [INFO]     skip: Buffalo Home Remodeling & Remediation Services — no email on site
+2026-06-08 12:03:07,362 [INFO]     skip: Rodriguez Remodeling — no website
+2026-06-08 12:03:32,569 [INFO]     skip: Premier Remodeling & Construction — no email on site
+2026-06-08 12:03:34,223 [INFO]     KEEP [2/10]: Father And Son Remodeling LLC. | 832) 488-7453 | fatherandsonremodelingllc197@gmail.com  -> wrote to CSV
+2026-06-08 12:03:37,786 [INFO]     KEEP [3/10]: Master Remodelers, LLC | 713) 705-9583 | mremodeler@gmail.com  -> wrote to CSV
+2026-06-08 12:03:41,512 [INFO]     KEEP [4/10]: Houston's Preferred Contractors | 346) 733-9969 | alfonso@houstonspreferredcontractors.com  -> wrote to CSV
+2026-06-08 12:03:46,181 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 12:03:51,939 [ERROR] Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-06-08 12:03:51,940 [ERROR] Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-06-08 12:03:56,220 [ERROR] Task was destroyed but it is pending!
+task: <Task pending name='Task-430' coro=<BrowserContext.close() done, defined at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_browser_context.py:571> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[SyncBase._sync.<locals>.<lambda>() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_sync_base.py:111, ProtocolCallback.__init__.<locals>.cb() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py:230]>
+2026-06-08 12:03:56,231 [ERROR] Task was destroyed but it is pending!
+task: <Task pending name='Task-429' coro=<Page.wait_for_selector() done, defined at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_page.py:417> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[SyncBase._sync.<locals>.<lambda>() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_sync_base.py:111, ProtocolCallback.__init__.<locals>.cb() at C:\Users\ODL PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py:230]>
+2026-06-08 12:05:19,081 [INFO] Cities : Houston TX
+2026-06-08 12:05:19,081 [INFO] TLCs   : 31
+2026-06-08 12:05:19,082 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 12:05:19,082 [INFO] Headless: False
+2026-06-08 12:05:20,542 [INFO] Output file for Houston TX: contractors_Houston_TX.csv
+2026-06-08 12:05:20,544 [INFO] 
+2026-06-08 12:05:20,545 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 12:05:20,555 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 12:06:32,480 [INFO]     found 12 listings on Maps
+2026-06-08 12:06:37,791 [INFO]     skip: Crescent Remodeling Houston — no email on site
+2026-06-08 12:06:53,258 [INFO]     skip: Smart Home Remodeling — no email on site
+2026-06-08 12:07:04,672 [INFO]     skip: Home Remedy — no email on site
+2026-06-08 12:07:06,057 [INFO]     KEEP [1/10]: Home Remodeling Expert Houston | 832) 447-7687 | info@houstonremodelingexpert.com  -> wrote to CSV
+2026-06-08 12:07:09,231 [INFO]     KEEP [2/10]: DS Total Remodeling | 281) 617-0170 | admin@dstotalremodelingtx.com  -> wrote to CSV
+2026-06-08 12:07:11,668 [INFO]     KEEP [3/10]: Houston Builders Inc | 832) 888-1036 | office@houstonbuilderstexas.com  -> wrote to CSV
+2026-06-08 12:07:32,094 [INFO]     skip: Premier Remodeling & Construction — no email on site
+2026-06-08 12:07:47,544 [INFO]     skip: Affordable Home Builders of Texas, LLC — no email on site
+2026-06-08 12:07:51,203 [INFO]     KEEP [4/10]: Houston's Preferred Contractors | 346) 733-9969 | alfonso@houstonspreferredcontractors.com  -> wrote to CSV
+2026-06-08 12:08:08,124 [INFO]     skip: Aura Home Remodeling and Construction — no email on site
+2026-06-08 12:08:08,125 [INFO]     skip: Adbi Home Remodeling. — no website
+2026-06-08 12:08:17,695 [INFO]     skip: TriFection Remodeling & Construction — no email on site
+2026-06-08 12:08:21,243 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 12:10:16,684 [INFO]     found 19 listings on Maps
+2026-06-08 12:10:27,928 [INFO]     skip: Big City Construction Co — no email on site
+2026-06-08 12:10:30,207 [INFO]     KEEP [5/10]: Kitchen & Bathroom Remodel | 713) 902-9693 | info@kitchenandbathroom-remodel.com  -> wrote to CSV
+2026-06-08 12:10:32,947 [INFO]     KEEP [6/10]: Expo Home Improvement | 832) 384-9038 | expocare@expohomeimprovement.com  -> wrote to CSV
+2026-06-08 12:10:34,958 [INFO]     KEEP [7/10]: Buzz Home Remodeling | 832) 447-6374 | Buzzhomeremodeling@gmail.com  -> wrote to CSV
+2026-06-08 12:10:35,584 [INFO]     KEEP [8/10]: R&L Home Remodel | 832) 346-7408 | ronhomeremodeling@gmail.com  -> wrote to CSV
+2026-06-08 12:10:36,357 [INFO]     KEEP [9/10]: Pi Kitchen and Bath - Houston | 631) 888-5887 | Houston@bykbs.com  -> wrote to CSV
+2026-06-08 12:15:23,231 [INFO] Cities : Houston TX
+2026-06-08 12:15:23,232 [INFO] TLCs   : 31
+2026-06-08 12:15:23,232 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 12:15:23,233 [INFO] Headless: False
+2026-06-08 12:15:25,470 [INFO] Run timestamp: 20260608_121525 (separate files per run)
+2026-06-08 12:15:25,471 [INFO] Output file for Houston TX: contractors_Houston_TX_20260608_121525.csv
+2026-06-08 12:15:25,471 [INFO] 
+2026-06-08 12:15:25,472 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 12:15:25,472 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 12:16:47,329 [INFO]     found 9 listings on Maps
+2026-06-08 12:17:02,467 [INFO]     skip: Smart Home Remodeling — no email on site
+2026-06-08 12:17:13,927 [INFO]     skip: Home Remedy — no email on site
+2026-06-08 12:17:15,129 [INFO]     KEEP [1/10]: Home Remodeling Expert Houston | 832) 447-7687 | info@houstonremodelingexpert.com  -> wrote to CSV
+2026-06-08 12:17:39,971 [INFO]     skip: Buffalo Home Remodeling & Remediation Services — no email on site
+2026-06-08 12:18:03,308 [INFO]     skip: Premier Remodeling & Construction — no email on site
+2026-06-08 12:18:06,671 [INFO]     KEEP [2/10]: DS Total Remodeling | 281) 617-0170 | admin@dstotalremodelingtx.com  -> wrote to CSV
+2026-06-08 12:18:07,674 [INFO]     KEEP [3/10]: Blue Star Construction | 713) 513-0294 | bluestarconstruction07@hotmail.com  -> wrote to CSV
+2026-06-08 12:18:09,837 [INFO]     KEEP [4/10]: Impulse Custom Remodel and Repair LLC | 703) 939-4525 | Impulsecustomremodeling@gmail.com  -> wrote to CSV
+2026-06-08 12:18:30,910 [INFO]     KEEP [5/10]: Mejia Remodeling and Handyman Services | 281) 734-5233 | mejiarem64@gmail.com  -> wrote to CSV
+2026-06-08 12:18:35,259 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 12:19:20,742 [INFO]     found 10 listings on Maps
+2026-06-08 12:19:25,642 [INFO]     skip: Big City Construction Co — no email on site
+2026-06-08 12:19:27,588 [INFO]     KEEP [6/10]: Kitchen & Bathroom Remodel | 713) 902-9693 | info@kitchenandbathroom-remodel.com  -> wrote to CSV
+2026-06-08 12:19:28,231 [INFO]     KEEP [7/10]: Pi Kitchen and Bath - Houston | 631) 888-5887 | Houston@bykbs.com  -> wrote to CSV
+2026-06-08 12:19:47,291 [INFO]     skip: Mr Bathroom Remodeling Houston — no email on site
+2026-06-08 12:19:53,464 [INFO]     skip: West Shore Home — no email on site
+2026-06-08 12:19:55,492 [INFO]     KEEP [8/10]: Olivo Remodeling, LLC | 832) 718-4853 | eben@eyebytes.com  -> wrote to CSV
+2026-06-08 12:19:59,243 [ERROR] Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-06-08 12:20:52,648 [INFO] Cities : Houston TX
+2026-06-08 12:20:52,649 [INFO] TLCs   : 31
+2026-06-08 12:20:52,649 [INFO] Target : 6-10 contractors per TLC (with email)
+2026-06-08 12:20:52,649 [INFO] Headless: False
+2026-06-08 12:20:54,511 [INFO] Run timestamp: 20260608_122054 (separate files per run)
+2026-06-08 12:20:54,514 [INFO] Output file for Houston TX: contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:20:54,516 [INFO] 
+2026-06-08 12:20:54,516 [INFO] ==> [Houston TX] TLC: Additions Remodeling Renovations  (services: 5)
+2026-06-08 12:20:54,517 [INFO]   - search: 'Basement Remodeling'
+2026-06-08 12:21:59,844 [INFO]     found 8 listings on Maps
+2026-06-08 12:22:05,353 [INFO]     skip: Crescent Remodeling Houston — no email on site
+2026-06-08 12:22:06,930 [INFO]     KEEP [1/10]: Tell Projects General Contractors | 866) 451-2575 | info@tellprojectstx.com  -> wrote to CSV
+2026-06-08 12:22:23,986 [INFO]     skip: Coast Design & Build Houston — no email on site
+2026-06-08 12:22:24,536 [INFO]     KEEP [2/10]: Starz Home Remodeling | 832) 422-2299 | info@starzhomeremodeling.com  -> wrote to CSV
+2026-06-08 12:22:25,824 [INFO]     KEEP [3/10]: Home Remodeling Expert Houston | 832) 447-7687 | info@houstonremodelingexpert.com  -> wrote to CSV
+2026-06-08 12:22:27,803 [INFO]     KEEP [4/10]: Houston Builders Inc | 832) 888-1036 | office@houstonbuilderstexas.com  -> wrote to CSV
+2026-06-08 12:22:49,610 [INFO]     skip: Premier Remodeling & Construction — no email on site
+2026-06-08 12:22:54,741 [INFO]     KEEP [5/10]: Master Remodelers, LLC | 713) 705-9583 | mremodeler@gmail.com  -> wrote to CSV
+2026-06-08 12:22:59,199 [INFO]   - search: 'Bathroom Remodeling'
+2026-06-08 12:23:45,401 [INFO]     found 9 listings on Maps
+2026-06-08 12:23:47,921 [INFO]     KEEP [6/10]: Kitchen & Bathroom Remodel | 713) 902-9693 | info@kitchenandbathroom-remodel.com  -> wrote to CSV
+2026-06-08 12:24:06,454 [INFO]     skip: Re-Bath — no email on site
+2026-06-08 12:24:31,564 [INFO]     skip: Houston Remodeling Contractors — no email on site
+2026-06-08 12:24:37,013 [INFO]     skip: West Shore Home — no email on site
+2026-06-08 12:24:47,941 [INFO]     skip: Home Remedy — no email on site
+2026-06-08 12:25:09,677 [INFO]     skip: Kitchen Remodel Masters Houston — no email on site
+2026-06-08 12:25:33,285 [INFO]     skip: Leaf Home Bath — no email on site
+2026-06-08 12:25:34,296 [INFO]     KEEP [7/10]: Northeast Houston Renovation LLC | 713) 791-3302 | info@northeasthoustonrenovation.com  -> wrote to CSV
+2026-06-08 12:25:37,423 [INFO]   - search: 'Home Remodeling'
+2026-06-08 12:26:18,783 [INFO]     found 18 listings on Maps
+2026-06-08 12:26:19,398 [INFO]     KEEP [8/10]: R&L Home Remodel | 832) 346-7408 | ronhomeremodeling@gmail.com  -> wrote to CSV
+2026-06-08 12:26:21,520 [INFO]     KEEP [9/10]: Expo Home Improvement | 832) 384-9038 | expocare@expohomeimprovement.com  -> wrote to CSV
+2026-06-08 12:26:22,479 [INFO]     KEEP [10/10]: Olivo Remodeling, LLC | 832) 718-4853 | eben@eyebytes.com  -> wrote to CSV
+2026-06-08 12:26:26,407 [INFO] <== [Houston TX] Additions Remodeling Renovations — saved 10 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:26:26,408 [INFO] 
+2026-06-08 12:26:26,408 [INFO] ==> [Houston TX] TLC: Asphalt  (services: 4)
+2026-06-08 12:26:26,408 [INFO]   - search: 'Asphalt Contractors'
+2026-06-08 12:27:13,455 [INFO]     found 12 listings on Maps
+2026-06-08 12:27:15,361 [INFO]     KEEP [1/10]: Houston Asphalt and Concrete | 281) 832-5922 | chris@houpaving.com  -> wrote to CSV
+2026-06-08 12:27:17,509 [INFO]     KEEP [2/10]: A1 Construction Services | 713) 975-1819 | A1Sales@a1sp.com  -> wrote to CSV
+2026-06-08 12:27:22,750 [INFO]     KEEP [3/10]: Texas Materials | 713) 292-2868 | sabina.kearse@texasbit.com  -> wrote to CSV
+2026-06-08 12:27:26,080 [INFO]     KEEP [4/10]: American Paving | 281) 328-8296 | info@apc-tx.com  -> wrote to CSV
+2026-06-08 12:27:51,660 [INFO]     skip: Pavement Services — no email on site
+2026-06-08 12:27:52,663 [INFO]     KEEP [5/10]: Alpha Paving Industries - Houston Division (formerly Southtex) | 713) 597-3914 | sales@alphapaving.com  -> wrote to CSV
+2026-06-08 12:28:20,231 [INFO]     skip: Pavecon — no email on site
+2026-06-08 12:28:21,987 [INFO]     KEEP [6/10]: LDC Paving, Inc. | 832) 640-7296 | Estimates@LDCPaving.com  -> wrote to CSV
+2026-06-08 12:28:25,479 [INFO]     skip: Montana Pavement Group — no email on site
+2026-06-08 12:28:27,755 [INFO]     KEEP [7/10]: Sullivan's Paving | 281) 541-7012 | sullivanpaving@yahoo.com  -> wrote to CSV
+2026-06-08 12:28:29,018 [INFO]     KEEP [8/10]: Ace Asphalt & Concrete | 713) 677-0098 | sales@acesphalttx.com  -> wrote to CSV
+2026-06-08 12:28:46,869 [INFO]     skip: Forde Construction Co — no email on site
+2026-06-08 12:28:50,206 [INFO] <== [Houston TX] Asphalt — saved 8 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:28:50,206 [INFO] 
+2026-06-08 12:28:50,206 [INFO] ==> [Houston TX] TLC: Cabinets  (services: 5)
+2026-06-08 12:28:50,206 [INFO]   - search: 'Cabinet Contractors'
+2026-06-08 12:29:44,100 [INFO]     found 8 listings on Maps
+2026-06-08 12:29:59,800 [INFO]     skip: Perigold — no email on site
+2026-06-08 12:30:03,560 [INFO]     KEEP [1/10]: USA Cabinet Store - Kitchen & Bath | 346) 553-0402 | houston@usacabinetstore.com  -> wrote to CSV
+2026-06-08 12:30:09,108 [INFO]     skip: Espitia's Cabinet Door Makers, Inc. — no email on site
+2026-06-08 12:30:45,459 [INFO]     skip: Texan Millwork Inc — no email on site
+2026-06-08 12:30:56,880 [INFO]     skip: TexasCabinet — no email on site
+2026-06-08 12:30:57,714 [INFO]     KEEP [2/10]: Mikada Cabinets LLC | 713) 681-6116 | lucifermorningstar270695@gmail.com  -> wrote to CSV
+2026-06-08 12:30:57,715 [INFO]     skip: Cabinetree Kitchen & Bath Cabinetry — no website
+2026-06-08 12:30:57,715 [INFO]     skip: Coronado Cabinets LLC — no website
+2026-06-08 12:31:02,321 [INFO]   - search: 'Cabinet Installation'
+2026-06-08 12:31:48,253 [INFO]     found 3 listings on Maps
+2026-06-08 12:31:50,699 [INFO]     KEEP [3/10]: RTG Cabinets | 713) 357-6373 | ‍‍info@rtgcabinets.com  -> wrote to CSV
+2026-06-08 12:31:51,465 [INFO]     KEEP [4/10]: Evita Cabinets | 346) 234-9223 | info@evitacabinets.com  -> wrote to CSV
+2026-06-08 12:31:55,099 [INFO]   - search: 'Cabinet Refacing'
+2026-06-08 12:32:37,585 [INFO]     found 15 listings on Maps
+2026-06-08 12:32:55,967 [INFO]     KEEP [5/10]: Qwikkit | 844) 484-3548 | customerservice@qwikkit.com  -> wrote to CSV
+2026-06-08 12:33:00,794 [INFO]     KEEP [6/10]: Cabinet Refacing Twins | 281) 610-4705 | cgreaty@yahoo.com  -> wrote to CSV
+2026-06-08 12:33:17,926 [INFO]     skip: KitchenMakeover.com — no email on site
+2026-06-08 12:33:26,878 [INFO]     skip: TriFection Remodeling & Construction — no email on site
+2026-06-08 12:33:37,608 [INFO]     skip: Vey's painting & Refinishing — no email on site
+2026-06-08 12:33:38,348 [INFO]     KEEP [7/10]: Crafted Kitchens | 832) 725-6403 | info@mycraftedkitchen.com  -> wrote to CSV
+2026-06-08 12:33:40,115 [INFO]     KEEP [8/10]: In Stock Today Cabinets (IST CABINETS) | 346) 295-9555 | info@istcabinets.com  -> wrote to CSV
+2026-06-08 12:33:40,985 [INFO]     KEEP [9/10]: Bourbon Custom Cabinetry, LLC | 346) 624-8697 | invoice@bourboncustomcabinetry.com  -> wrote to CSV
+2026-06-08 12:34:05,184 [INFO]     skip: Kitchen Remodel Masters Houston — no email on site
+2026-06-08 12:34:07,122 [INFO]     KEEP [10/10]: Kitchen Tune-Up Houston | 281) 884-3824 | jboyd@kitchentuneup.com  -> wrote to CSV
+2026-06-08 12:34:12,024 [INFO] <== [Houston TX] Cabinets — saved 10 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:34:12,025 [INFO] 
+2026-06-08 12:34:12,025 [INFO] ==> [Houston TX] TLC: Carpentry Decks Porches  (services: 4)
+2026-06-08 12:34:12,025 [INFO]   - search: 'Carpentry Services'
+2026-06-08 12:35:00,902 [INFO]     found 8 listings on Maps
+2026-06-08 12:35:00,905 [INFO]     skip: INMA Custom Carpentry — no website
+2026-06-08 12:35:03,866 [INFO]     KEEP [1/10]: Custom Carpentry of Houston | 713) 504-4927 | info@customcarpentryofhouston.com  -> wrote to CSV
+2026-06-08 12:35:12,369 [INFO]     skip: JS Carpentry Houston — no email on site
+2026-06-08 12:35:15,548 [INFO]     KEEP [2/10]: Z Carpentry | 281) 965-7949 | info@zelayacabinets.com  -> wrote to CSV
+2026-06-08 12:35:42,144 [INFO]     skip: Precision Pro Carpentry — no email on site
+2026-06-08 12:35:42,144 [INFO]     skip: Pacheco Carpenter Services — no website
+2026-06-08 12:35:42,145 [INFO]     skip: PTS Construction Services — no website
+2026-06-08 12:35:42,145 [INFO]     skip: DLR & sons ccr — no website
+2026-06-08 12:35:46,305 [INFO]   - search: 'Deck & Porch Contractors'
+2026-06-08 12:36:26,045 [INFO]     found 12 listings on Maps
+2026-06-08 12:36:34,235 [INFO]     KEEP [3/10]: Southwest Property Landscaping | 713) 661-8887 | information@swplandscaping.com  -> wrote to CSV
+2026-06-08 12:36:41,750 [INFO]     skip: Jordan Deck and Shade — no email on site
+2026-06-08 12:36:45,388 [INFO]     KEEP [4/10]: Palapas Texas | 832) 368-5915 | palapastexas@gmail.com  -> wrote to CSV
+2026-06-08 12:36:48,537 [INFO]     skip: TCP Custom Outdoor Living — no email on site
+2026-06-08 12:36:50,202 [INFO]     KEEP [5/10]: N and V Patio, Construction & Remodeling, LLC | 281) 397-8703 | info@nandvpatioco.com  -> wrote to CSV
+2026-06-08 12:36:53,667 [INFO]     skip: Mr. Handyman of NW Houston and Jersey Village — no email on site
+2026-06-08 12:37:12,729 [INFO]     skip: VASQUEZ SPRAY DECK — no email on site
+2026-06-08 12:37:29,239 [INFO]     skip: Train Spray Deck — no email on site
+2026-06-08 12:37:36,460 [INFO]     skip: SUNDEK of Houston — no email on site
+2026-06-08 12:37:36,460 [INFO]     skip: Houston Custom Decks — no website
+2026-06-08 12:37:50,672 [INFO]     skip: New Gen Patio — no email on site
+2026-06-08 12:37:54,299 [INFO]     KEEP [6/10]: Houston's Preferred Contractors | 346) 733-9969 | alfonso@houstonspreferredcontractors.com  -> wrote to CSV
+2026-06-08 12:37:58,944 [INFO]   - search: 'Deck Installation'
+2026-06-08 12:38:38,722 [INFO]     found 12 listings on Maps
+2026-06-08 12:38:53,666 [INFO]     skip: Texas Pit Crafters — no email on site
+2026-06-08 12:38:54,958 [INFO]     skip: Space City — no email on site
+2026-06-08 12:38:58,566 [INFO]     KEEP [7/10]: Custom Decks and Pergolas LLC | 713) 482-9301 | customdecksandpergolas@gmail.com  -> wrote to CSV
+2026-06-08 12:38:59,357 [INFO]     skip: Houston Deck and Shade — no email on site
+2026-06-08 12:39:16,130 [INFO]     skip: Right Angle Home & Outdoors — no email on site
+2026-06-08 12:39:17,513 [INFO]     KEEP [8/10]: Lone Star Patio Builders | 281) 773-1255 | brian@lonestarpatiobuilders.com  -> wrote to CSV
+2026-06-08 12:39:19,569 [INFO]     KEEP [9/10]: Bentwood Deck and Fence | 281) 800-8292 | jimmy@bentwooddeckandfence.com  -> wrote to CSV
+2026-06-08 12:39:44,177 [INFO]     skip: Mix Solution Home & Office INC | Patio Cover- Pergolas- Decking- Concrete - Outdoor Builder North Of Houston — no email on site
+2026-06-08 12:39:55,764 [INFO]     skip: HHI PATIO COVERS — no email on site
+2026-06-08 12:40:00,551 [INFO] <== [Houston TX] Carpentry Decks Porches — saved 9 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:40:00,553 [INFO] 
+2026-06-08 12:40:00,555 [INFO] ==> [Houston TX] TLC: Concrete  (services: 5)
+2026-06-08 12:40:00,556 [INFO]   - search: 'Concrete Contractors'
+2026-06-08 12:40:51,546 [INFO]     found 10 listings on Maps
+2026-06-08 12:40:53,440 [INFO]     KEEP [1/10]: Keller | 281) 668-1870 | SalesCanada@geo-instruments.com  -> wrote to CSV
+2026-06-08 12:40:56,607 [INFO]     KEEP [2/10]: Magnolia Concrete | Houston Concrete Contractor | Commercial & Residential | 832) 479-2170 | Info@MagnoliaConcreteHTX.com  -> wrote to CSV
+2026-06-08 12:41:04,019 [INFO]     skip: Texas A&M Concrete, LLC — no email on site
+2026-06-08 12:41:16,861 [INFO]     skip: Leveled Concrete — no email on site
+2026-06-08 12:41:20,124 [INFO]     KEEP [3/10]: Houston's Preferred Contractors | 346) 733-9969 | alfonso@houstonspreferredcontractors.com  -> wrote to CSV
+2026-06-08 12:41:22,434 [INFO]     KEEP [4/10]: Lucky's Concrete North Houston | 713) 574-4644 | info@LuckysConcrete.org  -> wrote to CSV
+2026-06-08 12:41:27,229 [INFO]     KEEP [5/10]: Decorative Concrete Supply, Inc | 713) 462-8884 | decconsupplytech@gmail.com  -> wrote to CSV
+2026-06-08 12:41:28,551 [INFO]     KEEP [6/10]: Houston Asphalt and Concrete | 281) 832-5922 | chris@houpaving.com  -> wrote to CSV
+2026-06-08 12:41:41,591 [INFO]     skip: Demac Concrete — no email on site
+2026-06-08 12:41:42,922 [INFO]     KEEP [7/10]: Artisan Concrete & SurfaceWorks | 832) 613-5667 | office@artisanhouston.com  -> wrote to CSV
+2026-06-08 12:41:48,293 [INFO]   - search: 'Concrete Driveways'
+2026-06-08 12:42:32,339 [INFO]     found 8 listings on Maps
+2026-06-08 12:42:47,841 [INFO]     skip: Concrete Driveway Co. of Houston — no email on site
+2026-06-08 12:42:48,730 [INFO]     KEEP [8/10]: VOLCANO CONCRETE | 281) 235-3978 | estimates@volcanoconcrete.com  -> wrote to CSV
+2026-06-08 12:42:50,810 [INFO]     KEEP [9/10]: Cross Construction Services | 713) 254-1703 | info@ccsconcretedriveways.com  -> wrote to CSV
+2026-06-08 12:42:53,665 [INFO]     KEEP [10/10]: Texas luxury concrete | 832) 538-9317 | contact@%20texluxuryconcrete.com  -> wrote to CSV
+2026-06-08 12:42:58,759 [INFO] <== [Houston TX] Concrete — saved 10 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:42:58,760 [INFO] 
+2026-06-08 12:42:58,760 [INFO] ==> [Houston TX] TLC: Countertops  (services: 5)
+2026-06-08 12:42:58,760 [INFO]   - search: 'Countertop Contractors'
+2026-06-08 12:43:31,888 [INFO]     found 3 listings on Maps
+2026-06-08 12:43:33,550 [INFO]     KEEP [1/10]: Countertops & Flooring by Traditional Designs | 713) 463-5800 | sales@traditionaldesignsltd.com  -> wrote to CSV
+2026-06-08 12:43:33,551 [INFO]     skip: The Granite Crew LLC — no website
+2026-06-08 12:43:38,010 [INFO]     KEEP [2/10]: Granite Granite, Inc. | 713) 680-9191 | %20info@granitegraniteinc.com  -> wrote to CSV
+2026-06-08 12:43:42,360 [INFO]   - search: 'Countertop Installation'
+2026-06-08 12:44:44,897 [INFO]     found 2 listings on Maps
+2026-06-08 12:44:51,893 [INFO]     skip: BW Granite Design — no email on site
+2026-06-08 12:44:55,064 [INFO]     KEEP [3/10]: Milestone Countertops | 713) 818-4499 | john@milestonetopsus.com  -> wrote to CSV
+2026-06-08 12:44:58,934 [INFO]   - search: 'Countertop Repair'
+2026-06-08 12:46:29,554 [INFO]     found 4 listings on Maps
+2026-06-08 12:46:41,610 [INFO]     KEEP [4/10]: Medina countertops | 832) 933-4646 | Medinacountertops@gmail.com  -> wrote to CSV
+2026-06-08 12:46:49,789 [INFO]     KEEP [5/10]: Omni Surfaces Central | Marble Granite Quartz Porcelain | 713) 463-5000 | sales@omnisurfaces.com  -> wrote to CSV
+2026-06-08 12:46:55,035 [INFO]   - search: 'Countertop Replacement'
+2026-06-08 12:49:21,265 [INFO]     found 3 listings on Maps
+2026-06-08 12:49:30,125 [INFO]     KEEP [6/10]: Target Stone LLC | 832) 827-8663 | sales@targetstoneusa.com  -> wrote to CSV
+2026-06-08 12:49:59,765 [INFO]     skip: Kitchen Remodel Masters Houston — no email on site
+2026-06-08 12:50:04,247 [INFO]   - search: 'Custom Countertops'
+2026-06-08 12:50:59,321 [INFO]     found 3 listings on Maps
+2026-06-08 12:51:02,860 [INFO]     skip: CABINET AND FLOOR SURPLUS — no email on site
+2026-06-08 12:51:08,854 [INFO] <== [Houston TX] Countertops — saved 6 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:51:08,854 [INFO] 
+2026-06-08 12:51:08,855 [INFO] ==> [Houston TX] TLC: Doors  (services: 4)
+2026-06-08 12:51:08,855 [INFO]   - search: 'Door Contractors'
+2026-06-08 12:52:12,323 [INFO]     found 8 listings on Maps
+2026-06-08 12:52:14,737 [INFO]     KEEP [1/10]: Door Masters of Houston | 713) 932-9343 | test@allmoxy.com  -> wrote to CSV
+2026-06-08 12:52:31,806 [INFO]     skip: Ready Doors Texas — no email on site
+2026-06-08 12:52:40,526 [INFO]     skip: American Doors — no email on site
+2026-06-08 12:52:42,632 [INFO]     KEEP [2/10]: Same Day Garage Door Service & Repair | 346) 445-7253 | info@wordpress-874103-5864809.cloudwaysapps.com  -> wrote to CSV
+2026-06-08 12:53:10,596 [INFO]     skip: JS Doors N More — no email on site
+2026-06-08 12:53:18,123 [INFO]     KEEP [3/10]: WeFix Garage Door Repair | 713) 257-8551 | Info@wefixgaragedoorrepair.com  -> wrote to CSV
+2026-06-08 12:53:22,286 [INFO]     KEEP [4/10]: Door Clearance Center | 713) 937-9132 | sales@doorcc.com  -> wrote to CSV
+2026-06-08 12:53:30,749 [INFO]     skip: Robert's Doors — no email on site
+2026-06-08 12:53:34,884 [INFO]   - search: 'Door Installation'
+2026-06-08 12:54:20,069 [INFO]     found 10 listings on Maps
+2026-06-08 12:54:26,306 [INFO]     KEEP [5/10]: Primo Doors - Residential Exterior & Interior Door Store | 713) 380-5595 | sales@primodoors.com  -> wrote to CSV
+2026-06-08 12:54:51,894 [INFO]     skip: Crown Overhead Doors — no email on site
+2026-06-08 12:54:51,896 [INFO]     skip: Door King — no website
+2026-06-08 12:54:54,146 [INFO]     KEEP [6/10]: Mirabella Doors – Houston | 713) 252-6508 | contactus@mirabelladoors.com  -> wrote to CSV
+2026-06-08 12:55:36,962 [INFO]     skip: Optima Iron Doors - Iron Doors Houston — no email on site
+2026-06-08 12:55:38,722 [INFO]     KEEP [7/10]: Door Masters of Texas | 281) 738-1169 | info@doormastersoftexas.com  -> wrote to CSV
+2026-06-08 12:55:44,421 [INFO]   - search: 'Door Repair'
+2026-06-08 12:56:26,344 [INFO]     found 9 listings on Maps
+2026-06-08 12:56:35,588 [INFO]     skip: Lone Star Door Refinishing — no email on site
+2026-06-08 12:56:44,437 [INFO]     skip: Door Service of Houston — no email on site
+2026-06-08 12:56:49,324 [INFO]     KEEP [8/10]: M.G.A Garage Door Repair Houston TX | 713) 936-2255 | info@garagedoors-houstontx.com  -> wrote to CSV
+2026-06-08 12:56:50,472 [INFO]     KEEP [9/10]: Fix N Go Garage Door Repair Of Houston | 832) 400-2992 | Dispatchfixngo@gmail.com  -> wrote to CSV
+2026-06-08 12:57:05,429 [INFO]     skip: ARMSCO Doors and Docks (dock levelers, overhead door service and repair) — no email on site
+2026-06-08 12:57:09,003 [INFO] <== [Houston TX] Doors — saved 9 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 12:57:09,003 [INFO] 
+2026-06-08 12:57:09,003 [INFO] ==> [Houston TX] TLC: Drainage  (services: 4)
+2026-06-08 12:57:09,003 [INFO]   - search: 'Drainage Contractors'
+2026-06-08 12:57:53,378 [INFO]     found 10 listings on Maps
+2026-06-08 12:57:54,594 [INFO]     KEEP [1/10]: Southwest Property Landscaping | 713) 661-8887 | information@swplandscaping.com  -> wrote to CSV
+2026-06-08 12:57:56,408 [INFO]     KEEP [2/10]: Blalock Landscaping & Drainage, Inc | 713) 977-1964 | info@blalocklandscaping.com  -> wrote to CSV
+2026-06-08 12:57:59,237 [INFO]     KEEP [3/10]: Drain Xperts Of Houston | 832) 776-8003 | backyarddrains@gmail.com  -> wrote to CSV
+2026-06-08 12:58:00,732 [INFO]     KEEP [4/10]: Houston Heights LLC | 281) 701-4474 | juan@heightsirrigation.com  -> wrote to CSV
+2026-06-08 12:58:02,644 [INFO]     KEEP [5/10]: Moss Landscaping | 713) 861-5511 | info@mosslandscaping.com  -> wrote to CSV
+2026-06-08 12:58:04,620 [INFO]     KEEP [6/10]: Houston Hardscape Inc | 713) 688-4333 | Info@houstonhardscape.com  -> wrote to CSV
+2026-06-08 12:58:05,860 [INFO]     KEEP [7/10]: Sicola Landscape | 713) 686-6470 | service@sicolacorp.com  -> wrote to CSV
+2026-06-08 12:58:09,665 [INFO]     skip: Helms Landscape Design, LLC — no email on site
+2026-06-08 12:58:27,002 [INFO]     skip: Blue Llama Landscapes — no email on site
+2026-06-08 12:58:31,021 [INFO]     skip: Groundworks Foundation Repair Houston — no email on site
+2026-06-08 12:58:34,517 [INFO]   - search: 'Drainage System Repair'
+2026-06-08 12:59:21,502 [INFO]     found 11 listings on Maps
+2026-06-08 12:59:33,217 [INFO]     skip: Andy's Sprinkler, Drainage & Lighting — no email on site
+2026-06-08 12:59:38,781 [INFO]     skip: SafeWater Services — no email on site
+2026-06-08 12:59:50,313 [INFO]     skip: Drain Care Sewer And Hydrojet LLC — no email on site
+2026-06-08 12:59:54,772 [INFO]     KEEP [8/10]: Luke's Plumbing & Air Conditioning | 713) 701-7245 | info@calllukes.com  -> wrote to CSV
+2026-06-08 13:00:12,161 [INFO]     skip: Texas Irrigation, Lighting, Mosquito, Drain — no email on site
+2026-06-08 13:00:27,534 [INFO]     skip: C&R Plumbing Services, LLC. — no email on site
+2026-06-08 13:00:27,535 [INFO]     skip: Texas Quality Plumbing — no website
+2026-06-08 13:00:27,536 [INFO]     skip: Irrigation Design Services — no website
+2026-06-08 13:00:44,127 [INFO]     skip: All-Pro Sprinklers & Irrigation — no email on site
+2026-06-08 13:00:48,484 [INFO] <== [Houston TX] Drainage — saved 8 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 13:00:48,484 [INFO] 
+2026-06-08 13:00:48,484 [INFO] ==> [Houston TX] TLC: Drywall  (services: 4)
+2026-06-08 13:00:48,485 [INFO]   - search: 'Drywall Contractors'
+2026-06-08 13:01:32,640 [INFO]     found 11 listings on Maps
+2026-06-08 13:01:34,341 [INFO]     KEEP [1/10]: The Sheetrock Man | 713) 412-2700 | thesheetrockmanhouston@gmail.com  -> wrote to CSV
+2026-06-08 13:01:43,554 [INFO]     skip: Rod Drywall Services, LLC — no email on site
+2026-06-08 13:01:43,555 [INFO]     skip: Drywall Superior Patching — no website
+2026-06-08 13:01:43,555 [INFO]     skip: Magnum Drywall Inc — no website
+2026-06-08 13:01:43,556 [INFO]     skip: Contreras Drywall — no website
+2026-06-08 13:01:47,437 [INFO]     skip: O & L DRYWALL REPAIR AND PAINTING — no email on site
+2026-06-08 13:01:47,437 [INFO]     skip: Young & Sons Drywall — no website
+2026-06-08 13:01:49,045 [INFO]     KEEP [2/10]: PatchMaster Houston’s Inner Loop | 281) 317-0045 | jcalvin@patchmaster.com  -> wrote to CSV
+2026-06-08 13:01:49,045 [INFO]     skip: Drywall Guy Houston LLC — no website
+2026-06-08 13:01:53,008 [INFO]     skip: Mr. Handyman of NW Houston and Jersey Village — no email on site
+2026-06-08 13:02:00,419 [INFO]     skip: Marek Brothers Systems, LLC — no email on site
+2026-06-08 13:02:04,877 [INFO]   - search: 'Drywall Finishing'
+2026-06-08 13:02:46,960 [INFO]     found 10 listings on Maps
+2026-06-08 13:02:48,760 [INFO]     KEEP [3/10]: 911 Houston Drywall Repair | 713) 296-9341 | 911houstondrywallrepair@gmail.com  -> wrote to CSV
+2026-06-08 13:02:48,760 [INFO]     skip: Cepeda DryWall LLC — no website
+2026-06-08 13:02:48,761 [INFO]     skip: Joel’s Painting and Drywall Repairs — no website
+2026-06-08 13:02:59,536 [INFO]     skip: Vey's painting & Refinishing — no email on site
+2026-06-08 13:03:13,484 [INFO]     skip: Rojas Drywall & Paint llc. — no email on site
+2026-06-08 13:03:16,537 [INFO]   - search: 'Drywall Installation'
+2026-06-08 13:04:01,726 [INFO]     found 8 listings on Maps
+2026-06-08 13:04:13,416 [INFO]     skip: The Patch Boys of West Houston — no email on site
+2026-06-08 13:04:19,285 [INFO]     skip: Olympia Drywall Co — no email on site
+2026-06-08 13:04:19,286 [INFO]     skip: C&M Drywall and painting — no website
+2026-06-08 13:04:19,286 [INFO]     skip: Drake Interiors, Inc. — no website
+2026-06-08 13:04:20,286 [INFO]     KEEP [4/10]: D'tails Home D'tailing | 713) 501-6096 | team@latofonts.com  -> wrote to CSV
+2026-06-08 13:04:31,306 [INFO]     skip: Ace Handyman Services Central Houston — no email on site
+2026-06-08 13:04:49,895 [INFO]     skip: SK Houston Constructions — no email on site
+2026-06-08 13:04:49,980 [INFO]     skip: Burr Metro Construction — no email on site
+2026-06-08 13:04:54,585 [INFO]   - search: 'Drywall Repair'
+2026-06-08 13:05:49,370 [INFO]     found 15 listings on Maps
+2026-06-08 13:05:59,461 [INFO]     skip: 911 Painters — no email on site
+2026-06-08 13:06:07,984 [INFO]     skip: Patlan Painting Pros — no email on site
+2026-06-08 13:06:08,422 [INFO]     KEEP [5/10]: R&L Home Remodel | 832) 346-7408 | ronhomeremodeling@gmail.com  -> wrote to CSV
+2026-06-08 13:06:10,357 [INFO]     KEEP [6/10]: SR Painting & Drywall Repair | 832) 600-5745 | srpintingdrywallrepair@gmail.com  -> wrote to CSV
+2026-06-08 13:06:10,359 [INFO]     skip: Medrano’s drywall repair and painting — no website
+2026-06-08 13:06:15,404 [INFO] <== [Houston TX] Drywall — saved 6 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 13:06:15,405 [INFO] 
+2026-06-08 13:06:15,405 [INFO] ==> [Houston TX] TLC: Electrician Electrical  (services: 6)
+2026-06-08 13:06:15,405 [INFO]   - search: 'Electrical Installation'
+2026-06-08 13:07:15,118 [INFO]     found 7 listings on Maps
+2026-06-08 13:07:34,283 [INFO]     skip: Nextdoor Electric — no email on site
+2026-06-08 13:07:36,371 [INFO]     KEEP [1/10]: Smart Choice Electrical | 713) 955-5350 | houstonelectricians@gmail.com  -> wrote to CSV
+2026-06-08 13:07:36,371 [INFO]     skip: Watkins Family Electricians — no website
+2026-06-08 13:07:36,513 [INFO]     skip: S Branch Electric — no email on site
+2026-06-08 13:07:47,355 [INFO]     skip: Camden Electric LLC — no email on site
+2026-06-08 13:08:00,460 [INFO]     skip: RBG Services LLC — no email on site
+2026-06-08 13:08:16,014 [INFO]     skip: TRIO Electric — no email on site
+2026-06-08 13:08:20,356 [INFO]   - search: 'Electrical Panel Upgrades'
+2026-06-08 13:09:28,393 [INFO]     found 5 listings on Maps
+2026-06-08 13:09:32,881 [INFO]     KEEP [2/10]: Definite Electric, LLC | 832) 580-9613 | definite.electric@gmail.com  -> wrote to CSV
+2026-06-08 13:09:33,595 [INFO]     KEEP [3/10]: Trizone Electric LLC | 832) 477-3360 | info@trizoneelectric.com  -> wrote to CSV
+2026-06-08 13:09:36,632 [INFO]   - search: 'Electrical Repair'
+2026-06-08 13:10:55,438 [INFO]     found 6 listings on Maps
+2026-06-08 13:10:59,944 [INFO]     KEEP [4/10]: Central Electrician | 281) 409-3030 | susannicholass082@gmail.com  -> wrote to CSV
+2026-06-08 13:11:01,004 [INFO]     KEEP [5/10]: A1 Plus Electrical, Plumbing and Air Conditioning Repair | 832) 509-5747 | info@a1pluselectrical.com  -> wrote to CSV
+2026-06-08 13:11:07,913 [INFO]     KEEP [6/10]: North Side Electric Motors | 713) 869-2111 | Sales@NorthSideElectricMotors.com  -> wrote to CSV
+2026-06-08 13:11:30,803 [INFO]     skip: Merit Electric Co — no email on site
+2026-06-08 13:11:34,023 [INFO]   - search: 'Electricians'
+2026-06-08 13:12:16,920 [INFO]     found 10 listings on Maps
+2026-06-08 13:12:18,809 [INFO]     KEEP [7/10]: Power Surge Electric Llc | 281) 221-9395 | Tylerbeene@powersurgeelectricllc.com  -> wrote to CSV
+2026-06-08 13:12:29,671 [INFO]     skip: Coastline Electric Company, Inc. — no email on site
+2026-06-08 13:13:00,981 [INFO]     skip: Colwell Electric — no email on site
+2026-06-08 13:13:34,151 [INFO]     skip: Electrical Masters Company Inc. — no email on site
+2026-06-08 13:13:42,758 [INFO]     skip: Melton Electrical & Structured Cabling — no email on site
+2026-06-08 13:13:42,759 [INFO]     skip: Tyco Electrical Services — no website
+2026-06-08 13:13:48,138 [INFO]     KEEP [8/10]: Mister Sparky Electrician Houston | 713) 428-2120 | team@abrhco.com  -> wrote to CSV
+2026-06-08 13:13:54,113 [INFO] <== [Houston TX] Electrician Electrical — saved 8 contractors (with email). CSV + XLSX updated -> contractors_Houston_TX_20260608_122054.csv
+2026-06-08 13:13:54,114 [INFO] 
+2026-06-08 13:13:54,114 [INFO] ==> [Houston TX] TLC: Excavation Services  (services: 5)
+2026-06-08 13:13:54,114 [INFO]   - search: 'Excavation Contractors'
+2026-06-08 13:14:39,690 [INFO]     found 11 listings on Maps
+2026-06-08 13:14:58,085 [INFO]     skip: Mike's Westside Rental — no email on site
+2026-06-08 13:15:00,234 [INFO]     KEEP [1/10]: Doctor Demolition, LLC | 832) 202-9037 | info@doctordemolitiontx.com  -> wrote to CSV
+2026-06-08 13:15:02,784 [INFO]     KEEP [2/10]: KRS BACKHOE SERVICE LLC || KRS EXCAVATION | 346) 419-1512 | OFFICE@KRSEXCAVATION.COM  -> wrote to CSV

@@ -1,0 +1,139 @@
+tlc_slug,service_slug,service_name
+additions-remodeling-renovations,basement-remodeling,Basement Remodeling
+additions-remodeling-renovations,bathroom-remodeling,Bathroom Remodeling
+additions-remodeling-renovations,home-remodeling,Home Remodeling
+additions-remodeling-renovations,kitchen-remodeling,Kitchen Remodeling
+additions-remodeling-renovations,remodeling-contractors,Remodeling Contractors
+asphalt,asphalt-contractors,Asphalt Contractors
+asphalt,asphalt-driveways,Asphalt Driveways
+asphalt,asphalt-repair,Asphalt Repair
+asphalt,asphalt-sealcoating,Asphalt Sealcoating
+cabinets,cabinet-contractors,Cabinet Contractors
+cabinets,cabinet-installation,Cabinet Installation
+cabinets,cabinet-refacing,Cabinet Refacing
+cabinets,cabinet-repair,Cabinet Repair
+cabinets,custom-cabinets,Custom Cabinets
+carpentry-decks-porches,carpentry-services,Carpentry Services
+carpentry-decks-porches,deck-and-porch-contractors,Deck & Porch Contractors
+carpentry-decks-porches,deck-installation,Deck Installation
+carpentry-decks-porches,deck-repair,Deck Repair
+concrete,concrete-contractors,Concrete Contractors
+concrete,concrete-driveways,Concrete Driveways
+concrete,concrete-installation,Concrete Installation
+concrete,concrete-patios,Concrete Patios
+concrete,concrete-repair,Concrete Repair
+countertops,countertop-contractors,Countertop Contractors
+countertops,countertop-installation,Countertop Installation
+countertops,countertop-repair,Countertop Repair
+countertops,countertop-replacement,Countertop Replacement
+countertops,custom-countertops,Custom Countertops
+doors,door-contractors,Door Contractors
+doors,door-installation,Door Installation
+doors,door-repair,Door Repair
+doors,door-replacement,Door Replacement
+drainage,drainage-contractors,Drainage Contractors
+drainage,drainage-system-repair,Drainage System Repair
+drainage,french-drain-installation,French Drain Installation
+drainage,yard-drainage-solutions,Yard Drainage Solutions
+drywall,drywall-contractors,Drywall Contractors
+drywall,drywall-finishing,Drywall Finishing
+drywall,drywall-installation,Drywall Installation
+drywall,drywall-repair,Drywall Repair
+electrician-electrical,electrical-installation,Electrical Installation
+electrician-electrical,electrical-panel-upgrades,Electrical Panel Upgrades
+electrician-electrical,electrical-repair,Electrical Repair
+electrician-electrical,electricians,Electricians
+electrician-electrical,ev-charger-installation,EV Charger Installation
+electrician-electrical,generator-installation,Generator Installation
+excavation-services,excavation-contractors,Excavation Contractors
+excavation-services,grading-contractors,Grading Contractors
+excavation-services,land-clearing,Land Clearing
+excavation-services,land-grading,Land Grading
+excavation-services,site-preparation,Site Preparation
+fencing,fence-contractors,Fence Contractors
+fencing,fence-installation,Fence Installation
+fencing,fence-repair,Fence Repair
+fencing,fence-replacement,Fence Replacement
+flooring,flooring-contractors,Flooring Contractors
+flooring,flooring-installation,Flooring Installation
+flooring,flooring-repair,Flooring Repair
+flooring,flooring-replacement,Flooring Replacement
+foundation-services,foundation-contractors,Foundation Contractors
+foundation-services,foundation-installation,Foundation Installation
+foundation-services,foundation-repair,Foundation Repair
+foundation-services,foundation-replacement,Foundation Replacement
+garage-overhead-doors-openers,garage-door-contractors,Garage Door Contractors
+garage-overhead-doors-openers,garage-door-installation,Garage Door Installation
+garage-overhead-doors-openers,garage-door-repair,Garage Door Repair
+garage-overhead-doors-openers,garage-door-replacement,Garage Door Replacement
+general-contractors,general-contractors,General Contractors
+general-contractors,home-additions,Home Additions
+general-contractors,home-construction,Home Construction
+general-contractors,major-renovations,Major Renovations
+grading-gravel-crushed-stone,driveway-grading,Driveway Grading
+grading-gravel-crushed-stone,gradinggravelstone-contractors,Grading/Gravel/Stone Contractors
+grading-gravel-crushed-stone,gravelstone-installation,Gravel/Stone Installation
+heating-cooling,hvac-contractors,HVAC Contractors
+heating-cooling,hvac-installation,HVAC Installation
+heating-cooling,hvac-maintenance,HVAC Maintenance
+heating-cooling,hvac-repair,HVAC Repair
+heating-cooling,hvac-replacement,HVAC Replacement
+insulation,insulation-contractors,Insulation Contractors
+insulation,insulation-installation,Insulation Installation
+insulation,insulation-replacement,Insulation Replacement
+insulation,insulation-upgrades,Insulation Upgrades
+irrigation-sprinkler-systems,irrigation-contractors,Irrigation Contractors
+irrigation-sprinkler-systems,irrigation-system-upgrades,Irrigation System Upgrades
+irrigation-sprinkler-systems,sprinkler-installation,Sprinkler Installation
+irrigation-sprinkler-systems,sprinkler-repair,Sprinkler Repair
+irrigation-sprinkler-systems,sprinkler-system-upgrades,Sprinkler System Upgrades
+landscaping-services,landscape-design,Landscape Design
+landscaping-services,landscape-installation,Landscape Installation
+landscaping-services,landscape-maintenance,Landscape Maintenance
+landscaping-services,landscaping-contractors,Landscaping Contractors
+plumbing,emergency-plumbing,Emergency Plumbing
+plumbing,plumbers,Plumbers
+plumbing,plumbing-installation,Plumbing Installation
+plumbing,plumbing-repair,Plumbing Repair
+plumbing,water-heater-services,Water Heater Services
+pools,pool-contractors,Pool Contractors
+pools,pool-installation,Pool Installation
+pools,pool-maintenance,Pool Maintenance
+pools,pool-renovation,Pool Renovation
+pools,pool-repair,Pool Repair
+restoration,fire-damage-restoration,Fire Damage Restoration
+restoration,mold-remediation,Mold Remediation
+restoration,restoration-contractors,Restoration Contractors
+restoration,water-damage-restoration,Water Damage Restoration
+roofing,roof-inspection,Roof Inspection
+roofing,roof-installation,Roof Installation
+roofing,roof-repair,Roof Repair
+roofing,roof-replacement,Roof Replacement
+roofing,roofing-contractors,Roofing Contractors
+septic,aerobic-system-installation,Aerobic System Installation
+septic,drain-field-repair,Drain Field Repair
+septic,septic-contractors,Septic Contractors
+septic,septic-repair,Septic Repair
+septic,septic-system-installation,Septic System Installation
+septic,septic-tank-pumping,Septic Tank Pumping
+siding,siding-contractors,Siding Contractors
+siding,siding-installation,Siding Installation
+siding,siding-repair,Siding Repair
+siding,siding-replacement,Siding Replacement
+solar,solar-contractors,Solar Contractors
+solar,solar-installation,Solar Installation
+solar,solar-repair,Solar Repair
+solar,solar-system-upgrades,Solar System Upgrades
+tree-services,stump-removal,Stump Removal
+tree-services,tree-removal,Tree Removal
+tree-services,tree-service-contractors,Tree Service Contractors
+tree-services,tree-trimming,Tree Trimming
+wells,water-well-contractors,Water Well Contractors
+wells,well-drilling,Well Drilling
+wells,well-pump-installation,Well Pump Installation
+wells,well-pump-repair,Well Pump Repair
+wells,well-water-storage-tank-installation,Well Water Storage Tank Installation
+windows,window-contractors,Window Contractors
+windows,window-installation,Window Installation
+windows,window-repair,Window Repair
+windows,window-replacement,Window Replacement
