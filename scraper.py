@@ -3,9 +3,13 @@
 Per-TLC strategy:
 - For each city x TLC, walk through every service slug under that TLC.
 - For each service, search Google Maps (English forced via ?hl=en&gl=us).
-- Inspect each listing. Skip any listing that does not yield an email.
-- Stop a TLC as soon as MAX_PER_TLC email-bearing contractors are collected.
-- A live console log prints every keep / skip so you can see progress.
+- Keep every listing. Listings with no website or no scrapable email are
+  still recorded with an empty `email` column so they can be sorted later.
+- A live console log prints every keep so you can see progress.
+
+Output: one CSV per city per run with all contractors mixed; the matching
+XLSX is rebuilt with two sheets — `with_email` and `no_email` — split by
+whether the row has an email.
 
 Required output fields per row:
     company name, phone, full address, email, zip, website (optional)
@@ -387,21 +391,13 @@ def scrape_tlc_for_city(
             name = listing.get("business_name", "")
             website = listing.get("website", "")
 
-            if not website:
-                log.info("    skip: %s — no website", name)
-                seen.update(keys)
-                continue
-
-            try:
-                email = extract_email(website)
-            except Exception as exc:
-                logging.getLogger().debug("email extract failed for %s: %s", website, exc)
-                email = ""
-
-            if not email:
-                log.info("    skip: %s — no email on site", name)
-                seen.update(keys)
-                continue
+            email = ""
+            if website:
+                try:
+                    email = extract_email(website)
+                except Exception as exc:
+                    logging.getLogger().debug("email extract failed for %s: %s", website, exc)
+                    email = ""
 
             listing["email"] = email
             listing["zip"] = extract_zip(listing.get("address", ""))
@@ -414,20 +410,32 @@ def scrape_tlc_for_city(
             collected.append(listing)
             seen.update(keys)
             flush_row(listing, csv_path)
-            log.info(
-                "    KEEP [%d]: %s | %s | %s  -> wrote to CSV",
-                len(collected),
-                name,
-                listing.get("phone", ""),
-                email,
-            )
+
+            if email:
+                log.info(
+                    "    KEEP [%d]: %s | %s | %s  -> with_email",
+                    len(collected),
+                    name,
+                    listing.get("phone", ""),
+                    email,
+                )
+            else:
+                reason = "no website" if not website else "no email on site"
+                log.info(
+                    "    KEEP [%d]: %s | %s | (%s)  -> no_email",
+                    len(collected),
+                    name,
+                    listing.get("phone", ""),
+                    reason,
+                )
 
         sleep_between()
 
-    if len(collected) < MIN_PER_TLC:
+    email_count = sum(1 for r in collected if r.get("email"))
+    if email_count < MIN_PER_TLC:
         log.warning(
             "  [!] %s/%s only produced %d contractors with emails (soft floor %d).",
-            city, tlc_name, len(collected), MIN_PER_TLC,
+            city, tlc_name, email_count, MIN_PER_TLC,
         )
 
     return collected
@@ -446,12 +454,22 @@ def flush_row(row: Dict[str, str], csv_path: str) -> None:
 
 
 def rebuild_xlsx_from_csv(csv_path: str, xlsx_path: str) -> None:
-    """Rebuild the Excel file from the live city CSV. Call after each TLC."""
+    """Rebuild the Excel file from the live city CSV.
+
+    Splits rows into two sheets by whether `email` is populated:
+    `with_email` and `no_email`. Both sheets share the same columns so
+    they can be merged back in Excel if needed.
+    """
     if not os.path.exists(csv_path):
         return
     try:
         df = pd.read_csv(csv_path, dtype=str).fillna("")
-        df.to_excel(xlsx_path, index=False)
+        has_email = df["email"].str.strip() != "" if "email" in df.columns else False
+        with_email = df[has_email]
+        no_email = df[~has_email]
+        with pd.ExcelWriter(xlsx_path, engine="openpyxl") as writer:
+            with_email.to_excel(writer, sheet_name="with_email", index=False)
+            no_email.to_excel(writer, sheet_name="no_email", index=False)
     except Exception as exc:
         logging.getLogger().warning("xlsx rebuild failed: %s", exc)
 
@@ -548,10 +566,13 @@ def main() -> int:
                     # Rows were flushed live per-contractor; just refresh xlsx.
                     rebuild_xlsx_from_csv(csv_path, xlsx_path)
 
+                    with_email_n = sum(1 for r in records if r.get("email"))
+                    no_email_n = len(records) - with_email_n
                     log.info(
-                        "<== [%s] %s — saved %d contractors (with email). "
-                        "CSV + XLSX updated -> %s",
-                        city, slug_to_name(tlc_slug), len(records), csv_path,
+                        "<== [%s] %s — saved %d contractors (%d with email, "
+                        "%d without). CSV + XLSX updated -> %s",
+                        city, slug_to_name(tlc_slug),
+                        len(records), with_email_n, no_email_n, csv_path,
                     )
         finally:
             try:
